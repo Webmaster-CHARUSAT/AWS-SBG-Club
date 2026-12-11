@@ -47,14 +47,14 @@ This repository houses the active **Next.js (App Router)** web application under
 
 ## 🛠 Tech Stack
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Framework & Language** | Next.js `16.3.8` (App Router / Turbopack), React `19.2.8`, TypeScript `5` |
-| **Styling & UI** | Tailwind CSS `v4`, `tw-animate-css`, Base UI, `class-variance-authority`, `clsx`, `tailwind-merge` |
-| **Animations & 3D** | `framer-motion` / `motion`, `gsap`, `lenis`, `cobe`, `embla-carousel-react` |
-| **Icons** | `lucide-react`, `@tabler/icons-react`, `react-icons`, `@hugeicons/react` |
-| **Email Backend** | `nodemailer` (`^10.6.4`) via Next.js Route Handler (`/api/contact`) |
-| **Linting** | ESLint `9` (`eslint-config-next`) |
+| Layer                    | Technologies                                                                                       |
+| :----------------------- | :------------------------------------------------------------------------------------------------- |
+| **Framework & Language** | Next.js `16.3.8` (App Router / Turbopack), React `19.2.8`, TypeScript `5`                          |
+| **Styling & UI**         | Tailwind CSS `v4`, `tw-animate-css`, Base UI, `class-variance-authority`, `clsx`, `tailwind-merge` |
+| **Animations & 3D**      | `framer-motion` / `motion`, `gsap`, `lenis`, `cobe`, `embla-carousel-react`                        |
+| **Icons**                | `lucide-react`, `@tabler/icons-react`, `react-icons`, `@hugeicons/react`                           |
+| **Email Backend**        | `nodemailer` (`^10.6.4`) via Next.js Route Handler (`/api/contact`)                                |
+| **Linting**              | ESLint `9` (`eslint-config-next`)                                                                  |
 
 ---
 
@@ -138,12 +138,12 @@ Charusat_AWS_Club/
 
 ### Available Scripts (`frontend/package.json`)
 
-| Command | Description |
-| :--- | :--- |
-| `pnpm dev` | Starts the Next.js development server |
+| Command      | Description                                                        |
+| :----------- | :----------------------------------------------------------------- |
+| `pnpm dev`   | Starts the Next.js development server                              |
 | `pnpm build` | Creates the optimized production build (static + SSG + API routes) |
-| `pnpm start` | Runs the production server after building |
-| `pnpm lint` | Runs ESLint across the frontend codebase |
+| `pnpm start` | Runs the production server after building                          |
+| `pnpm lint`  | Runs ESLint across the frontend codebase                           |
 
 ---
 
@@ -179,12 +179,14 @@ Add or update entries in `EVENTS`:
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feat/your-feature`)
-3. Commit your changes 
+3. Commit your changes
 4. Push to your branch and open a Pull Request
 
 ---
+
 ## 📄 License
 
 Intended for educational and community use by the **AWS Student Builder Group at CHARUSAT**. Ensure institutional branding and guidelines are respected before public or commercial reuse.
-#   A W S - S B G - C l u b  
+#   A W S - S B G - C l u b 
+ 
  
