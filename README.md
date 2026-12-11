@@ -187,6 +187,6 @@ Add or update entries in `EVENTS`:
 ## 📄 License
 
 Intended for educational and community use by the **AWS Student Builder Group at CHARUSAT**. Ensure institutional branding and guidelines are respected before public or commercial reuse.
-#   A W S - S B G - C l u b 
+#   A W S - S B G - C l u b  
  
  
