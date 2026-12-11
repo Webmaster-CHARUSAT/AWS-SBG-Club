@@ -4,3 +4,4 @@ export const SITE_NAME = "AWS SBG CHARUSAT"
 export const SITE_DESCRIPTION =
   "AWS SBG CHARUSAT is the AWS Student Builder Group (formerly AWS Cloud Club) at Charotar University of Science and Technology. Join cloud workshops, certification bootcamps and events."
 export const OG_IMAGE = "/team/Team_Group_Photo.jpg"
+// Live site: https://awssbg.charusat.ac.in
